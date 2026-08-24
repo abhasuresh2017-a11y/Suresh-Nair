@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Keraleeya Samajam Dombivli</string>
+    <string name="app_subtitle">Membership Management App</string>
+    <string name="samajam_org_name">Keraleeya Samajam (Regd.) Dombivli</string>
+    <string name="samajam_org_name_ml">കേരളീയ സമാജം (രജി.) ഡോംബിവ്‌ലി</string>
+    <string name="tagline">Serving the Dombivli Malayali Community since 1963</string>
+    <string name="tagline_ml">1963 മുതൽ ഡോംബിവ്‌ലി മലയാളി സമൂഹത്തിന് സേവനം നൽകുന്നു</string>
+</resources>

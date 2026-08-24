@@ -1,0 +1,6 @@
+{
+  "name": "Keraleeya Samajam Dombivli",
+  "description": "Membership Management App for Keraleeya Samajam (Regd.) Dombivli to manage member records, profiles, updates, verification, and digital cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

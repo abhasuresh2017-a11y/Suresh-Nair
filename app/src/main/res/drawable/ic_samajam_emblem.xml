@@ -1,0 +1,86 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Background Badge -->
+    <path
+        android:pathData="M48,4 A44,44 0,1,0 48,92 A44,44 0,1,0 48,4 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="96"
+                android:endY="96"
+                android:type="linear">
+                <item android:color="#FF0D472B" android:offset="0.0" />
+                <item android:color="#FF072717" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Gold Border Ring -->
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"
+        android:pathData="M48,48m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+
+    <!-- Inner thin decorative border -->
+    <path
+        android:strokeColor="#C5A059"
+        android:strokeWidth="1"
+        android:fillColor="#00000000"
+        android:pathData="M48,48m-36,0a36,36 0,1 1,72 0a36,36 0,1 1,-72 0" />
+
+    <!-- Flame Top Glow -->
+    <path
+        android:pathData="M48,22 C45,26 45,30 48,33 C51,30 51,26 48,22 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="48"
+                android:startY="22"
+                android:endX="48"
+                android:endY="33"
+                android:type="linear">
+                <item android:color="#FFFFE082" android:offset="0.0" />
+                <item android:color="#FFFF8F00" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Nilavilakku Golden Lamp Elements -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M45,33 L51,33 L50,36 L46,36 Z" />
+
+    <!-- Lamp Oil Cup (Thattu) -->
+    <path
+        android:fillColor="#FFC72C"
+        android:pathData="M38,36 C38,36 40,40 48,40 C56,40 58,36 58,36 L56,43 L40,43 Z" />
+
+    <!-- Upper Pillar -->
+    <path
+        android:fillColor="#E6B800"
+        android:pathData="M46,43 L50,43 L49.5,52 L46.5,52 Z" />
+
+    <!-- Middle Ring -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M43,52 L53,52 L51,55 L45,55 Z" />
+
+    <!-- Lower Pillar -->
+    <path
+        android:fillColor="#E6B800"
+        android:pathData="M46.5,55 L49.5,55 L49,64 L47,64 Z" />
+
+    <!-- Base Stand (Peedam) -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M38,64 L58,64 L61,71 L35,71 Z" />
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M33,71 L63,71 L64,74 L32,74 Z" />
+</vector>

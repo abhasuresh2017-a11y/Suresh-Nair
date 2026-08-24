@@ -1,0 +1,70 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Golden Emblem Ring -->
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0" />
+
+    <!-- Dotted inner ring -->
+    <path
+        android:strokeColor="#C5A059"
+        android:strokeWidth="1.2"
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0" />
+
+    <!-- Flame glow -->
+    <path
+        android:pathData="M54,32 C51,36 51,40 54,42 C57,40 57,36 54,32 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="32"
+                android:endX="54"
+                android:endY="42"
+                android:type="linear">
+                <item android:color="#FFFFD700" android:offset="0.0" />
+                <item android:color="#FFFF8C00" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Lamp Top Crown -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M51,42 L57,42 L56,45 L52,45 Z" />
+
+    <!-- Lamp Bowl (Thattu) Top Tier -->
+    <path
+        android:fillColor="#FFC72C"
+        android:pathData="M43,45 C43,45 44,48 54,48 C64,48 65,45 65,45 L63,50 L45,50 Z" />
+
+    <!-- Lamp Middle Pillar -->
+    <path
+        android:fillColor="#E6B800"
+        android:pathData="M52,50 L56,50 L55.5,58 L52.5,58 Z" />
+
+    <!-- Lamp Middle Ring -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M49,58 L59,58 L57,60 L51,60 Z" />
+
+    <!-- Lamp Lower Pillar -->
+    <path
+        android:fillColor="#E6B800"
+        android:pathData="M52.5,60 L55.5,60 L55,67 L53,67 Z" />
+
+    <!-- Lamp Base Stand (Peedam) -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M44,67 L64,67 L66,72 L42,72 Z" />
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M40,72 L68,72 L69,75 L39,75 Z" />
+</vector>
